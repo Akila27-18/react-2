@@ -1,14 +1,9 @@
 
 import React from "react";
-import { TemperatureProvider } from "./TemperatureContext";
-import WeatherApp from "./WeatherApp";
+import UserManagement from "./UserManagement";
 
 function App() {
-  return (
-    <TemperatureProvider>
-      <WeatherApp />
-    </TemperatureProvider>
-  );
+  return <UserManagement />;
 }
 
 export default App;
