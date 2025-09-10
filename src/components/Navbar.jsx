@@ -1,25 +1,12 @@
 import React from "react";
-import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 function Navbar() {
-  const linkStyle = ({ isActive }) => ({
-    margin: "1rem",
-    textDecoration: "none",
-    color: isActive ? "green" : "blue",
-    fontWeight: isActive ? "bold" : "normal",
-  });
-
   return (
-    <nav style={{ padding: "1rem", borderBottom: "1px solid #ccc" }}>
-      <NavLink to="/" style={linkStyle} end>
-        Home
-      </NavLink>
-      <NavLink to="/services" style={linkStyle}>
-        Services
-      </NavLink>
-      <NavLink to="/contact" style={linkStyle}>
-        Contact
-      </NavLink>
+    <nav style={{ padding: "1rem", background: "#333", color: "#fff" }}>
+      <Link to="/" style={{ margin: "1rem", color: "#fff" }}>Home</Link>
+      <Link to="/about" style={{ margin: "1rem", color: "#fff" }}>About</Link>
+      <Link to="/contact" style={{ margin: "1rem", color: "#fff" }}>Contact</Link>
     </nav>
   );
 }

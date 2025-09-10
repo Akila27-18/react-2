@@ -1,7 +1,12 @@
 import React from "react";
 
 function Home() {
-  return <h1>Welcome to Home Page</h1>;
+  return (
+    <div style={{ padding: "1rem" }}>
+      <h1>Welcome to My Portfolio</h1>
+      <p>This is the home page.</p>
+    </div>
+  );
 }
 
 export default Home;
